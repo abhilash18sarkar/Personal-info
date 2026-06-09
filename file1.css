@@ -1,0 +1,118 @@
+body{
+     background : linear-gradient(to right, black, blue);
+    color: #42f566;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "consolas";
+}
+
+
+h1{
+    text-align: center;
+    font-family: "Press Start 2P";
+    color: white;
+    border-top: white dashed;
+    border-bottom: white dashed;
+}
+h2{
+    font-size: larger;
+    font-weight: bolder;
+    font-style: italic;
+    text-decoration: dashed underline yellow;
+}
+div{
+    font-size: large;
+    font-weight: bold;
+    border-style: dotted;
+    border-color: brown;
+    border-radius: 20px;
+    border-width: 5px;
+    padding : 10px
+}
+
+#div1{
+    color: #4de3ff;
+}
+#div2{
+    color: #fbbf24;
+    
+}
+#div3{
+    color: #c084fc;
+    
+}
+#div4{
+    color: #ff4d4d;
+    
+}
+#div5{
+    color: #2ecc71;
+    
+}
+#div6{
+    color: #e5e7eb;}
+
+#div7{
+    color: #d4af37;
+}
+#div8{
+    color: #c2b280;
+}
+#div9{
+    color: #64748b;
+}
+img{
+    float:right;
+
+
+}
+#IIT{
+    width: 50%;
+    position:relative;
+    top: -75px;
+}
+.interests{
+    
+    padding: 20px;
+}
+#f1{
+    
+    padding: 30px;
+    width: 50%;
+}
+#cricket{
+    padding:30px;
+    width:35%;
+}
+#football{
+    padding: 40px;
+    width: 45%;
+}
+a:link{
+    color: blue;
+
+}
+a:hover{
+    color:chartreuse
+}
+a:active{
+    color:yellow
+}
+#chess1{
+    padding: 50px;
+    width: 25%;
+}
+#chess2{
+    padding: 50px;
+    width: 25%;
+}
+#history{
+    padding: 50px;
+    width: 50%;
+}
+#geopolitics{
+    padding: 50px;
+    width: 25%;
+    position: relative;
+    top: -125px;
+}
